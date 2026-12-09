@@ -1,0 +1,25 @@
+# WAP to find roots of a quadratic equation ax2 + bx + c = 0
+
+import math as m
+
+a = int(input("enter value of a: "))
+b = int(input("enter value of b: "))
+c = int(input("enter value of c: "))
+
+if a == 0:
+    print("invalid")
+else:
+    d = m.pow(b, 2) - 4 * a * c
+    if d > 0:
+        r1 = (-b + m.sqrt(d)) / (2 * a)
+        r2 = (-b - m.sqrt(d)) / (2 * a)
+        print("Root 1:", r1)
+        print("Root 2:", r2)
+    elif d == 0:
+        r = -b / (2 * a)
+        print("Equal roots:", r)
+    else:
+        real = -b / (2 * a)
+        imag = m.sqrt(-d) / (2 * a)
+        print(f"Root 1: {real} + {imag}i")
+        print(f"Root 2: {real} - {imag}i")
